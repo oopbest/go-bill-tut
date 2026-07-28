@@ -1,0 +1,30 @@
+# Air (Live reload tool temporary files)
+tmp/
+
+# Output generated bill files
+bills/
+*.txt
+
+# Compiled Binaries & Executables
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+main
+app
+
+# OS Generated files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment configuration
+.env
